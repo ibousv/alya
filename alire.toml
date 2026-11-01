@@ -1,0 +1,9 @@
+name = "alya"
+description = "GPU-accelerated code editor core for the Ada and SPARK ecosystem"
+long-description = "ALYA is a code editor for the Ada and SPARK ecosystem written in Ada 2022. This crate ships the v0.1 foundation: a contract-checked gap buffer core, strict UTF-8 validation and a deterministic property test harness. Rendering, language intelligence and full Alire integration arrive in later milestones."
+version = "0.1.0"
+authors = ["ibousv"]
+maintainers = ["ibousv@proton.me"]
+licenses = "MIT"
+tags = ["editor", "ada", "spark", "text-processing"]
+executables = ["alya_tests", "alya_smoke"]
