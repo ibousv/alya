@@ -1,0 +1,12 @@
+obj/
+bin/
+lib/
+alire/
+.alire
+*.o
+*.ali
+*.lnk
+*.bexch
+gnatprove/
+*.spark
+*.log
