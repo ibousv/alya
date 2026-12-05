@@ -10,3 +10,4 @@ alire/
 gnatprove/
 *.spark
 *.log
+config/
