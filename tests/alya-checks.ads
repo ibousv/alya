@@ -8,6 +8,8 @@ package Alya.Checks is
 
    procedure Equal (Actual : String; Expected : String; Label : String);
 
+   procedure Equal (Actual : Character; Expected : Character; Label : String);
+
    procedure Equal (Actual : Natural; Expected : Natural; Label : String);
 
    procedure Finish;

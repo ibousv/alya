@@ -34,6 +34,14 @@ package body Alya.Checks is
             & """ want """ & Expected & """");
    end Equal;
 
+   procedure Equal (Actual : Character; Expected : Character; Label : String) is
+   begin
+      That (Actual = Expected,
+            Label
+            & " got '" & Actual
+            & "' want '" & Expected & "'");
+   end Equal;
+
    procedure Equal (Actual : Natural; Expected : Natural; Label : String) is
    begin
       That (Actual = Expected,
