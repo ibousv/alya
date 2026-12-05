@@ -26,6 +26,7 @@ alr build
 ./bin/alya_bench            M2 gates: cold start and 4K scroll budget
 ./bin/alya_smoke            built-in smoke demo
 ./bin/alya_smoke MANIFESTO.md   load a file, time it, exercise cursor edits
+./bin/alya_demo out.ppm     render a full editor frame to a P6 PPM image
 ```
 
 The crate has zero external dependencies, so a bare toolchain works too:
@@ -56,6 +57,7 @@ python3 tools/gen_font.py src/alya-font.adb
 | `src/alya-atlas.ads/.adb` | glyph atlas: 128x48 monochrome texture, tile mapping, coverage |
 | `src/alya-raster.ads/.adb` | reference RGBA rasterizer with per-pixel clipping |
 | `src/alya-frames.ads/.adb` | frame timing, rolling FPS, overlay text |
+| `src/alya_demo.adb` | composes a styled editor frame and dumps it as P6 PPM |
 | `src/alya_bench.adb` | cold start and 4K scroll benchmark with M2 gate checks |
 | `src/alya_smoke.adb` | smoke and demo executable |
 | `src/alya.ads` | crate identity |

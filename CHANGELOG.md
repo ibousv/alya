@@ -5,7 +5,9 @@ All notable changes to ALYA are documented in this file.
 The format is based on Keep a Changelog, and this project adheres to Semantic
 Versioning.
 
-## 0.2.0 - 2026-11-02
+## Unreleased
+
+## 0.2.2 - 2026-11-02
 
 ### Added
 
@@ -19,8 +21,12 @@ Versioning.
   property model, golden pixels, origin and clipping, determinism, frame timing,
   1080p and 4K throughput.
 - Benchmark executable `alya_bench` asserting the M2 headless gates: cold first 4K
-  frame median 8.5 ms (gate < 100 ms) and sustained 1 MiB scroll at 4K median 8.5 ms
-  per frame, 117 FPS (gate < 16.6 ms).
+  frame median 8.6 ms (gate < 100 ms) and sustained 1 MiB scroll at 4K median 8.6 ms
+  per frame, 117 FPS (gate < 16.6 ms) on the delivery machine; the executable fails
+  its exit status when any gate is crossed, so CI enforces the budget on every run.
+- Demo executable `alya_demo` composing a styled 640x240 editor frame (title bar,
+  tabs, gutter, token-colored Ada sample, gate report, live FPS overlay, status bar)
+  and writing it as a P6 PPM image with zero dependencies.
 - ADR-0001: renderer backend split, Raylib selected for the window layer, SDL2 and
   framebuffer blit recorded as fallbacks.
 
