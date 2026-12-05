@@ -3,7 +3,8 @@
 ## Workflow
 
 1. Fork the repository and create a topic branch.
-2. `alr build && ./bin/alya_tests` must pass before every push.
+2. `alr build && ./bin/alya_tests && ./bin/alya_render_tests && ./bin/alya_bench`
+   must pass before every push.
 3. Keep changes narrow; every behavior change ships with new checks in
    `tests/alya_tests.adb`.
 4. Open a pull request with a short rationale and the milestone it belongs to.
