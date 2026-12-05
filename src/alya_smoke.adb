@@ -21,7 +21,7 @@ procedure Alya_Smoke is
 begin
    if Ada.Command_Line.Argument_Count = 0 then
       Ada.Text_IO.Put_Line (Alya.Name & " " & Alya.Version & " smoke");
-      B.Insert ("ALYA v0.1.0 gap buffer online");
+      B.Insert ("ALYA v" & Alya.Version & " gap buffer online");
       Ada.Text_IO.Put_Line (Alya.Buffers.Contents (B.all));
       Ada.Text_IO.Put_Line
         ("bytes" & Natural'Image (Alya.Buffers.Length (B.all)));
