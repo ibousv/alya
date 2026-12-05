@@ -5,7 +5,7 @@ project Alya is
    for Exec_Dir use "bin";
    for Create_Missing_Dirs use "True";
    for Main use ("alya_tests.adb", "alya_smoke.adb", "alya_render_tests.adb",
-                 "alya_bench.adb");
+                 "alya_bench.adb", "alya_demo.adb");
 
    package Compiler is
       for Switches ("Ada") use ("-gnatwa", "-gnat2022", "-O2");

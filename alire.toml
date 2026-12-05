@@ -1,10 +1,11 @@
 name = "alya"
 description = "GPU-accelerated code editor core for the Ada and SPARK ecosystem"
-long-description = "ALYA is a code editor for the Ada and SPARK ecosystem written in Ada 2022. This crate ships the v0.2 renderer foundation: a contract-checked gap buffer core, strict UTF-8 validation, a cell-grid screen model, an embedded 8x8 glyph font and atlas, a deterministic RGBA reference rasterizer with clipping, frame timing with an FPS overlay, and two deterministic property test suites plus a benchmark harness for the cold start and scroll gates. Rendering, language intelligence and full Alire integration arrive in later milestones."
+long-description = "ALYA is a code editor for the Ada and SPARK ecosystem written in Ada 2022. This crate ships the v0.2 renderer foundation: a contract-checked gap buffer core, strict UTF-8 validation, a cell-grid screen model, an embedded 8x8 glyph font and atlas, a deterministic RGBA reference rasterizer with clipping, frame timing with an FPS overlay, a PPM frame demo, and two deterministic property test suites plus a benchmark harness for the cold start and scroll gates. Rendering, language intelligence and full Alire integration arrive in later milestones."
 version = "0.2.0"
 authors = ["The ALYA Project Contributors"]
 maintainers = ["The ALYA Project Contributors <alya@example.org>"]
 maintainers-logins = ["alya-maintainers"]
 licenses = "MIT"
 tags = ["editor", "ada", "spark", "text-processing"]
-executables = ["alya_tests", "alya_smoke", "alya_render_tests", "alya_bench"]
+executables = ["alya_tests", "alya_smoke", "alya_render_tests", "alya_bench",
+               "alya_demo"]
